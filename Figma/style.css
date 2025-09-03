@@ -1,0 +1,472 @@
+body {
+  font-family: 'Poppins', sans-serif !important;
+  scroll-behavior: smooth !important;
+}  
+  
+  
+  
+.outlined-text {
+    font-size: 50px;           /* Size of the text */
+    font-weight: bold;          /* Bold text */
+    color: transparent;         /* Make the inside transparent */
+    -webkit-text-stroke: 1px white; /* Outline thickness & color (works in most browsers) */
+  
+}
+
+.img {
+    width: 345px;
+    height: 260px;
+    border-radius: 45px;
+    background-size: cover;
+    margin-top: 30px;
+    object-fit: cover;
+}
+
+.img3 {
+    width: 345px;
+    height: 260px;
+    border-radius: 45px;
+    background-size: cover;
+    margin-top: 30px;
+    object-fit: cover;
+}
+
+.img4 {
+    width: 345px;
+    height: 260px;
+    border-radius: 45px;
+    background-size: cover;
+    margin-top: 30px;
+    object-fit: cover;
+}
+
+.p {
+  color: rgb(107, 1, 1);
+  font-weight: 700;
+  font-size: 14px;
+  margin-top: 10px;
+}
+
+.p2 {
+  color: #a98b8b;
+  font-weight: 700;
+  font-size: 14px;
+  margin-top: -15px;
+}
+
+.p3 {
+  color: rgb(107, 1, 1);
+  font-weight: 500;
+  font-size: 11px;
+  margin-top: 10px;
+}
+
+.patrick {
+  width: 650px;
+  height: 700px;
+  margin-left: -20px;
+  object-fit: cover;
+}
+
+.gpt {
+  width: 50px;
+  height: 55px;
+  margin-top: 100px;
+  margin-left: 60px;
+}
+
+.p4 {
+  margin-top: 115px;
+  font-size: 11px;
+  font-weight: bold;
+  color: white;
+  margin-left: 10px;
+}
+
+.p5 {
+  color: white;
+  font-weight: lighter;
+  margin-left: 50px;
+  margin-top: 25px;
+  line-height: 32px;
+}
+
+.gpt2 {
+  width: 100px;
+  margin-left: 20px;
+  margin-top: -15px;
+  object-fit: cover;
+}
+
+.input_small {
+  border-radius: 50px;
+  border: 1.5px solid #6b0101;
+  height: 37px;
+  width: 470px;
+  font-weight: 200;
+  font-size: 14px;
+  padding-left: 10px;
+  font-family: 'Poppins', sans-serif !important;
+  background-color: #e8e4e4;
+}
+
+.input_small:focus {
+    transition: 0.3s;
+    outline: none;
+    text-decoration: none;
+    border: 1.5px solid red !important;
+}
+
+.a:hover {
+    transition: 0.3s;
+    outline: none;
+    text-decoration: none;
+    color: rgb(177, 177, 177)  !important;
+}
+
+.input_p {
+  font-size: 11px;
+  color: #6b0101;
+  margin-left: 110px;
+  margin-top: 5px;
+}
+
+.input_medium {
+  border-radius: 50px;
+  border: 1.5px solid #6b0101;
+  height: 37px;
+  width: 1000px;
+  font-weight: 200;
+  font-size: 14px;
+  padding-left: 10px;
+  font-family: 'Poppins', sans-serif !important;
+  background-color: #e8e4e4;
+
+}
+
+.input_medium:focus {
+    transition: 0.3s;
+    outline: none;
+    text-decoration: none;
+    border: 1.5px solid red !important;
+}
+
+.input_large {
+  border-radius: 50px;
+  border: 1.5px solid #6b0101;
+  height: 57px;
+  width: 1000px;
+  font-weight: 200;
+  font-size: 14px;
+  padding-left: 10px;
+  font-family: 'Poppins', sans-serif !important;
+  background-color: #e8e4e4;
+
+}
+
+.input_large:focus {
+    transition: 0.3s;
+    outline: none;
+    text-decoration: none;
+    border: 1.5px solid red !important;
+}
+
+.btn {
+    margin-left: 110px;
+    background-color: #6b0101 !important;
+    color: white !important;
+    font-weight: bold !important;
+    font-size: 13px !important;
+    border-radius: 20px !important;
+    padding: 6px 30px !important;
+}
+
+.btn:hover {
+  outline: none !important;
+  text-decoration: none !important;
+  background-color: red !important;
+  transition: 0.3s !important;
+}
+
+.btn:focus {
+  outline: none !important;
+  text-decoration: none !important;
+  background-color: red !important;
+}
+
+.wdc24 {
+  width: 250px;
+  height: 350px;
+  border-radius: 40px;
+  object-fit: cover;
+  margin-top: 20px;
+}
+
+.wdc24_2 {
+  width: 250px;
+  height: 350px;
+  border-radius: 40px;
+  object-fit: cover;
+  margin-top: 20px;
+}
+
+.wdc24_3 {
+  width: 250px;
+  height: 350px;
+  border-radius: 40px;
+  object-fit: cover;
+  margin-top: 20px;
+}
+.wdc24_4 {
+  width: 250px;
+  height: 350px;
+  border-radius: 40px;
+  object-fit: cover;
+  margin-top: 20px;
+}
+
+@media (min-width:320px) and (max-width: 480px) {
+    .samsung-mobil {
+        width: 100%;
+    }
+    .navbar {
+      width: 1190px !important;
+    }
+    .navimg {
+      width: 1190px !important;
+    }
+    .imgnav {
+      margin-top: -70px;
+    }
+    .navbar-toggler-icon {
+      border: 1px solid white !important;
+    }
+
+    .a {
+      margin-top: -70px;
+    }
+
+    
+
+    .navbar-toggler {
+      margin-top: -80px;
+    }
+    .divr {
+      width: 1190px;
+    }
+    .dive {
+      width: 1190px;
+    }
+    .divi {
+      width: 1190px !important;
+    }
+    .divk {
+      width: 1190px !important;
+    }
+    .divj {
+      width: 1190px !important;
+    }
+    .divh {
+      width: 1190px !important;
+    }
+    .divg {
+      width: 1190px !important;
+    }
+    .divf {
+      width: 1190px !important;
+    }
+    .divd {
+      width: 1190px !important;
+    }
+    .img2 {
+      width: 1000px !important;
+    }
+    .hr {
+      width: 1190px !important;
+      margin-top: 0px !important;
+    }
+    .h11 {
+      margin-top: -350px !important;
+      margin-left: 600px !important;
+    }
+    .p3 {
+      width: 350px;
+    }
+
+    .class3 {
+      margin-left: -60px;
+    }
+
+    
+
+    .class {
+      margin-left: 380px !important;
+      margin-top: -445px !important;
+    }
+
+    .class2 {
+      margin-left: 800px !important;
+      margin-top: -445px !important;
+    }
+
+    .gpt {
+      margin-top: -615px;
+      margin-left: 700px;
+    }
+    .p4 {
+      margin-top: -600px;
+    }
+
+    .p5 {
+      margin-top: -510px;
+      margin-left: 700px;
+    }
+
+    .gpt2 {
+      margin-left: 670px;
+    }
+
+    .wdc24 {
+      margin-right: 10px;
+    }
+    .wdc24_2 {
+      margin-top: -375px;
+      margin-left: 320px !important;
+    }
+
+    .wdc24_3 {
+      margin-top: -415px;
+      margin-left: 610px !important;
+    }
+
+    .wdc24_4 {
+      margin-top: -460px;
+      margin-left: 910px !important;
+    }
+
+
+
+}
+
+@media (min-width:600px) and (max-width: 1020px) {
+    .samsung-mobil {
+    width: 100%;
+    }
+
+    .navbar {
+      width: 1190px !important;
+    }
+    .navimg {
+      width: 1190px !important;
+    }
+    .imgnav {
+      margin-top: -70px;
+    }
+    .navbar-toggler-icon {
+      border: 1px solid white !important;
+    }
+
+    .a {
+      margin-top: -70px;
+    }
+
+    
+
+    .navbar-toggler {
+      margin-top: -80px;
+    }
+    .divr {
+      width: 1190px;
+    }
+    .dive {
+      width: 1190px;
+    }
+    .divi {
+      width: 1190px !important;
+    }
+    .divk {
+      width: 1190px !important;
+    }
+    .divj {
+      width: 1190px !important;
+    }
+    .divh {
+      width: 1190px !important;
+    }
+    .divg {
+      width: 1190px !important;
+    }
+    .divf {
+      width: 1190px !important;
+    }
+    .divd {
+      width: 1190px !important;
+    }
+    .img2 {
+      width: 1000px !important;
+    }
+    .hr {
+      width: 1190px !important;
+      margin-top: 0px !important;
+    }
+    .h11 {
+      margin-top: -350px !important;
+      margin-left: 600px !important;
+    }
+    .p3 {
+      width: 350px;
+    }
+
+    .class3 {
+      margin-left: -60px;
+    }
+
+    
+
+    .class {
+      margin-left: 380px !important;
+      margin-top: -445px !important;
+    }
+
+    .class2 {
+      margin-left: 800px !important;
+      margin-top: -445px !important;
+    }
+
+    .gpt {
+      margin-top: -615px;
+      margin-left: 700px;
+    }
+    .p4 {
+      margin-top: -600px;
+    }
+
+    .p5 {
+      margin-top: -510px;
+      margin-left: 700px;
+    }
+
+    .gpt2 {
+      margin-left: 670px;
+    }
+
+    .wdc24 {
+      margin-right: 10px;
+    }
+    .wdc24_2 {
+      margin-top: -375px;
+      margin-left: 320px !important;
+    }
+
+    .wdc24_3 {
+      margin-top: -415px;
+      margin-left: 610px !important;
+    }
+
+    .wdc24_4 {
+      margin-top: -460px;
+      margin-left: 910px !important;
+    }
+
+    
+}
